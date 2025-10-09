@@ -13,7 +13,7 @@ body {
     justify-content: space-between;
     align-items: center;
     background-color: #d399cd;
-    color: rgb(105, 144, 221);
+    color: rgb(75, 117, 202);
     padding: 10px 20px;
     z-index: 100;
 }
@@ -106,12 +106,12 @@ main {
 
 h2 {
   text-align: center;
-  color: #1211ca;
+  color: #6c87eb;
 }
 
 /* Button */
 button {
-  background-color: #1211ca;
+  background-color: #9b2988;
   color: white;
   padding: 10px 20px;
   border: none;
@@ -120,12 +120,111 @@ button {
 }
 
 button:hover {
-  background-color: #3938d2;
+  background-color: #5959dc;
+}
+
+/* Section Hubungi Saya */
+.section-contact {
+  padding: 48px 16px;
+  background: #f8b8f7;
+  color: #264d9f;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.section-title {
+  font-size: 28px;
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+/* Form */
+.contact-form {
+  background: #c181c1;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+  font-size: 15px;
+  padding: 10px 12px;
+  border: 1px solid #e3e6ee;
+  border-radius: 8px;
+  outline: none;
+  transition: box-shadow .15s ease, border-color .15s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #6b8cff;
+  box-shadow: 0 0 0 4px rgba(107,140,255,0.08);
+}
+
+/* tombol */
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.btn-submit {
+  background: #a622b1;
+  color: rgb(253, 251, 251);
+  border: none;
+  padding: 10px 18px;
+  font-size: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform .08s ease, box-shadow .08s ease;
+}
+
+.btn-submit:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(59,130,246,0.15); }
+.btn-submit:active { transform: translateY(0); }
+
+/* feedback */
+.form-feedback {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #e0c2e6; /* hijau untuk sukses */
+}
+
+/* responsive */
+@media (min-width: 720px) {
+  .contact-form .form-group {
+    flex-direction: row;
+    align-items: center;
+  }
+  .contact-form .form-group label {
+    width: 160px;
+    margin-bottom: 0;
+  }
+  .contact-form .form-group input,
+  .contact-form .form-group textarea {
+    flex: 1;
+  }
+  .section-title { text-align: left; }
 }
 
 footer {
     padding: 20px;
-    background-color: #1211ca;
+    background-color: #749fea;
     color: white;
     text-align: center;
     font-weight: bold;

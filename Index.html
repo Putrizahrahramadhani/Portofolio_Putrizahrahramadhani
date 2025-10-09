@@ -28,27 +28,28 @@
 
 <main>
     <section id="content">
-        <h2>Tentang Saya</h2>
+        <h2>“🌸 About Me 🌸”</h2>
         <div class="about-section">
             <div class="about-text">
-                <h4>Selamat Datang,</h4>
+                <h4>Selamatt Datangg🤗</h4>
                 <h3> Saya Putri Zahrah Ramadhani </h3>
                 <p>Saat ini saya sedang belajar Pemrograman Web</p>
                 </p>
                 Seorang mahasiswa semester 3 Informatika dengan IPK 3.94/4.00 dan seorang affiliate tiktok,
                 Memiliki pengalaman di bidang IT. Serta calon Enterpreneur di masa depan.
+                ig:@ptrzhrmadh   tiktok:@n.zearaa
                 </p>
-                <button onclick="showMessage()">Klik Saya</button>
+                <button onclick="showMessage()">Klik Me</button>
             </div>
 
             <div class="about-image">
-                <img src="profile.jpeg" width="200" alt="ikon-penyambutan" class="hero-img" />
+                <img src="profil_portofolio.jpeg" width="200" alt="ikon-penyambutan" class="hero-img" />
             </div>
         </div>
     </section>
 
     <section id="skills">
-        <h2>Skills</h2>
+        <h2>🌻-My Skills-🌻</h2>
         <div class="skills">
             <div class="skill">
                 <i class="fab fa-html5"></i>
@@ -73,6 +74,36 @@
         </div>
     </section>
 </main>
+
+<!-- Section Hubungi Saya -->
+<section id="contact" class="section-contact">
+  <div class="container">
+    <h2 class="section-title">🌻Contact Me🌻</h2>
+
+    <form id="contact-form" class="contact-form" onsubmit="handleSubmit(event)" novalidate>
+      <div class="form-group">
+        <label for="name">Nama✨</label>
+        <input id="name" name="name" type="text" placeholder="Masukkan Namamu Guyss" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email✨</label>
+        <input id="email" name="email" type="email" placeholder="contoh@domain.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Pesan✨</label>
+        <textarea id="message" name="message" rows="6" placeholder="Tulis pesanmu di sini guyss..." required></textarea>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn-submit">Kirim</button>
+      </div>
+
+      <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
 
 <footer>
     <p>&copy; 2025 Praktikum Pemrograman web</p>
